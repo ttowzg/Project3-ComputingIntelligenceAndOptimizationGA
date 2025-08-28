@@ -1,0 +1,7 @@
+Parâmetros do Algoritmo Genético
+---------------------------------
+POP_SIZE: 100
+CXPB: 0.8
+MUTPB: 0.2
+NGEN: 200
+tournsize: 5
